@@ -1,0 +1,13 @@
+{
+  "name": "nodejs-ci-practice",
+  "version": "1.0.0",
+  "description": "Simple Node.js project for GitHub Actions CI practice",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "esbuild index.js --bundle --platform=node --outfile=dist/index.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.24.2"
+  }
+}
